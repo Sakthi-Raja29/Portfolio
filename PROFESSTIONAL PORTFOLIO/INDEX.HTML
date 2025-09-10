@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sakthi Rajagopal | Portfolio</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+    * {
+      margin: 0; padding: 0; box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+    a { text-decoration: none; color: #58a6ff; }
+
+    /* Navbar */
+    header {
+      background: #161b22;
+      padding: 15px 10%;
+      position: sticky; top: 0; z-index: 1000;
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    header h1 { font-size: 1.5rem; color: #f5f5f5; }
+    nav { display: flex; gap: 20px; }
+    nav a { font-weight: bold; color: #e6edf3; position: relative; }
+    nav a::after {
+      content: ""; position: absolute; width: 0%; height: 2px; 
+      background: #f39c12; left: 0; bottom: -5px; transition: width 0.3s;
+    }
+    nav a:hover::after { width: 100%; }
+    .menu-toggle { display: none; font-size: 1.8rem; cursor: pointer; }
+    @media (max-width: 768px) {
+      nav { display: none; flex-direction: column; background: #161b22;
+        position: absolute; top: 60px; right: 10%; width: 200px; border-radius: 8px; padding: 15px; }
+      nav.show { display: flex; }
+      .menu-toggle { display: block; color: #f39c12; }
+    }
+
+    /* Hero Banner */
+    .hero {
+      display: flex; align-items: center; justify-content: space-between;
+      height: 100vh; overflow: hidden;
+    }
+    .hero-text {
+      flex: 1; padding: 50px; z-index: 2;
+    }
+    .hero-text h1 { font-size: 2.5rem; color: #f39c12; margin-bottom: 15px; }
+    .hero-text p { margin-bottom: 20px; color: #c9d1d9; font-size: 1.2rem; }
+    .typing { color: #58a6ff; font-weight: bold; border-right: 2px solid #58a6ff; padding-right: 5px; }
+
+    .hero-buttons a {
+      display: inline-block; margin-right: 15px; padding: 10px 20px;
+      border-radius: 25px; border: 2px solid #f39c12;
+      transition: all 0.3s; font-weight: bold;
+    }
+    .hero-buttons a:hover { background: #f39c12; color: #fff; }
+
+    .hero-photo {
+  flex: 1;
+  height: 100%;
+  background: url("2d5ae6fc-993a-48ed-8bd5-cab855e469b3.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-photo img {
+  max-width: 80%;
+  height: auto;
+  border-radius: 10px; /* optional, nice look */
+  object-fit: contain; /* ensures full image fits */
+  max-height: 90vh;    /* prevent overflow */
+}
+
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    height: auto;
+  }
+  .hero-photo {
+    width: 100%;
+    height: auto;
+    background: none;   /* mobile la background image remove pannidum */
+  }
+  .hero-photo img {
+    width: 100%;        /* full width */
+    height: 100vh;       /* maintain ratio */
+    object-fit: contain;
+  }
+}
+
+    /* Section animation */
+    section { padding: 60px 10%; opacity: 0; transform: translateY(50px);
+      transition: all 0.8s ease; }
+    section.visible { opacity: 1; transform: translateY(0); }
+
+    h2 {
+      margin-bottom: 20px; color: #f39c12;
+      border-bottom: 2px solid #f39c12; display: inline-block; padding-bottom: 5px;
+    }
+    .skills span {
+      display: inline-block; margin: 8px; padding: 8px 12px;
+      background: #21262d; border-radius: 20px; font-size: 0.9rem;
+      transition: background 0.3s;
+    }
+    .skills span:hover { background: #f39c12; color: #fff; }
+    .project-card {
+      background: #161b22; padding: 20px; border-radius: 10px; margin-bottom: 20px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .project-card:hover {
+      transform: translateY(-5px); box-shadow: 0px 4px 15px rgba(243,156,18,0.3);
+    }
+    footer { text-align: center; padding: 20px; background: #161b22;
+      margin-top: 30px; color: #9da5b4; }
+    .contact a { display: block; margin: 8px 0; transition: color 0.3s; }
+    .contact a:hover { color: #f39c12; }
+  </style>
+</head>
+<body>
+
+  
+  <!-- Header -->
+  <header>
+    <h1>Sakthi Rajagopal</h1>
+    <div class="menu-toggle">☰</div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <!-- Hero Section -->
+<section class="hero">
+  <div class="hero-text">
+    <h1>Hi, I'm Sakthi Rajagopal</h1>
+    <p class="typing"></p>
+    <div class="hero-buttons">
+  <a href="#contact">Contact Me</a>
+  <a href="SAKTHI_RAJAGOPAL.pdf" target="_blank">Download CV</a>
+</div>
+
+  </div>
+  <div class="hero-photo">
+    <img src="image1.jpg" alt="Sakthi Rajagopal">
+  </div>
+</section>
+
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I’m a versatile and passionate Software Developer with hands-on expertise 
+      across full-stack development and cloud platforms. Proficient in 
+      Java, Python, C/C++, and MySQL, with experience building scalable web 
+      applications and cloud-native solutions using AWS, Azure, and Salesforce CRM.
+    </p>
+    <p>
+      🎓 MSC Computer Science (2021-2023) <br>
+      🎓 BSC Computer Science (2018-2021)
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <span>HTML</span><span>CSS</span><span>JavaScript</span>
+      <span>Spring Boot</span><span>Java</span><span>Python</span>
+      <span>MySQL</span><span>Azure</span><span>AWS</span><span>Salesforce CRM</span>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project-card">
+      <h3>E-Learning Course Registration System</h3>
+      <p>Developed during B.Sc (2018-2021). An online platform to manage 
+      course enrollment, scheduling, and student tracking.</p>
+    </div>
+    <div class="project-card">
+      <h3>College Transport Management System</h3>
+      <p>Built during M.Sc (2021-2023). A system for tracking routes, 
+      vehicle allocations, and real-time updates for students and staff.</p>
+    </div>
+  </section>
+
+  <!-- Work Experience -->
+  <section id="experience">
+    <h2>Work Experience</h2>
+    <div class="project-card">
+      <h3>Software Developer – Glidersoft</h3>
+      <p>Worked on full-stack development projects, focusing on scalable web 
+      applications and cloud integrations.</p>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="contact">
+      <a href="tel:+919360897203">📞 9360897203</a>
+      <a href="mailto:sakthirajagopal2905@gmail.com">📧 sakthirajagopal2905@gmail.com</a>
+      <a href="https://www.linkedin.com/in/sakthi-rajagopal-60006a201" target="_blank">💼 LinkedIn</a>
+      <a href="https://github.com/Sakthi-Raja29" target="_blank">💻 GitHub</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Sakthi Rajagopal | Portfolio</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    // Mobile menu toggle
+    const toggle = document.querySelector(".menu-toggle");
+    const nav = document.querySelector("nav");
+    toggle.addEventListener("click", () => {
+      nav.classList.toggle("show");
+    });
+
+    // Scroll animation
+    const sections = document.querySelectorAll("section");
+    const revealOnScroll = () => {
+      const triggerBottom = window.innerHeight * 0.8;
+      sections.forEach(section => {
+        const sectionTop = section.getBoundingClientRect().top;
+        if (sectionTop < triggerBottom) {
+          section.classList.add("visible");
+        }
+      });
+    };
+    window.addEventListener("scroll", revealOnScroll);
+    revealOnScroll();
+
+    // Typing animation
+    const roles = ["Software Developer", "Full Stack Developer", "Cloud Enthusiast"];
+    let roleIndex = 0, charIndex = 0;
+    const typingElement = document.querySelector(".typing");
+
+    function type() {
+      if (charIndex < roles[roleIndex].length) {
+        typingElement.textContent += roles[roleIndex].charAt(charIndex);
+        charIndex++;
+        setTimeout(type, 100);
+      } else {
+        setTimeout(erase, 2000);
+      }
+    }
+
+    function erase() {
+      if (charIndex > 0) {
+        typingElement.textContent = roles[roleIndex].substring(0, charIndex - 1);
+        charIndex--;
+        setTimeout(erase, 50);
+      } else {
+        roleIndex = (roleIndex + 1) % roles.length;
+        setTimeout(type, 200);
+      }
+    }
+
+    document.addEventListener("DOMContentLoaded", type);
+  </script>
+</body>
+</html>
